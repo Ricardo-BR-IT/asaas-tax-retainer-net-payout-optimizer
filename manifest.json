@@ -1,0 +1,33 @@
+{
+  "slug": "asaas-tax-retainer-net-payout-optimizer",
+  "name": "Asaas Tax-Retainer & Net-Payout Optimizer",
+  "platform": "asaas",
+  "niche": "Asaas & Flapp Store (flappstore.asaas.com) • B2B SaaS Financial Compliance",
+  "pitch_summary": "Automates the complex calculation of federal tax retentions (ISS, IRRF, CSLL, PIS, COFINS) on every Asaas payment receipt and dynamically adjusts the net payout to sub-accounts, ensuring legal compliance with Brazilian tax law while preventing cash flow leakage.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "calculate_federal_tax_retention",
+    "apply_dynamic_split_net_of_taxes",
+    "generate_compliance_tax_report"
+  ],
+  "sample_payload": {
+    "payment_id": "pay_1234567890",
+    "gross_amount": 5000.0,
+    "service_code": "1.07",
+    "retention_rates": {
+      "iss": 0.05,
+      "irrf": 0.015,
+      "csll": 0.01,
+      "pis_cofins": 0.0465
+    },
+    "apply_split_to_subaccount": true,
+    "include_asaas_fee_in_deduction": true
+  },
+  "scopes": [
+    "payments_read",
+    "payments_write",
+    "accounts_read",
+    "transfers_write"
+  ],
+  "payment_url": "https://buy.stripe.com/9B65kFgMF3lU8Og9sf9MZ1g"
+}
